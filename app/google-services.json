@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87175022945",
+    "project_id": "exemplo-nosql",
+    "storage_bucket": "exemplo-nosql.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87175022945:android:153d159aeff7ed7b585d20",
+        "android_client_info": {
+          "package_name": "com.fatec.votorantim.nosql.prjalex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfespAA32iYDxQq30h8sMgbzt4jltANcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
